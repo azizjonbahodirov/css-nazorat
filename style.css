@@ -1,0 +1,163 @@
+.bordered {
+    border: solid 1px;
+}
+
+.bor-black {
+    border-color: black;
+}
+
+.bor-rad10 {
+    border-radius: 10px;
+}
+
+.bor-red {
+    border-color: red;
+}
+
+.bor-rad25 {
+    border-radius: 25px;
+}
+
+.bg-deepskyblue {
+    background-color: deepskyblue;
+}
+
+.bord-left {
+    border-left: 1px solid;
+}
+
+.bord-green {
+    border-color: green;
+}
+
+.bg-azure {
+    background: azure;
+}
+
+.box-back-black-shad {
+    text-shadow: -5px 0px 2px black;
+}
+
+.box-green-top-left-shad {
+    text-shadow: -6px 6px 2px blue;
+}
+
+.box-blue-bot-right-shad {
+    text-shadow: 6px -6px 2px yellow;
+}
+.square{
+    width: 150px;
+    height: 150px;
+}
+/* Umumiy style */
+.square {
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    background-color: azure;
+    border: 1px solid black;
+    transition: all 0.5s ease;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+/* 1 - O'ngga yurib qaytib kelish */
+.anim-move:active {
+    animation: moveRight 2s ease-in-out infinite;
+}
+
+@keyframes moveRight {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(1000px); }
+    100% { transform: translateX(0); }
+}
+
+/* 2 - Aylanish */
+.anim-spin:active {
+    animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* 3 - Rang o'zgarishi */
+.anim-chamelion:hover {
+    animation: colorChange 2s ease-in-out infinite;
+}
+
+@keyframes colorChange {
+    0% { background-color: lightblue; }
+
+    50% { background-color: pink; }
+ 
+    100% { background-color: lightblue; }
+}
+
+/* 4 - Hammasi birlashgan: hoverda ishlaydi */
+.anim-all:hover {
+    animation: allEffects 2s linear infinite;
+}
+
+@keyframes allEffects {
+    0% {
+        transform: translateX(0) rotate(0deg);
+        background-color: lightblue;
+    }
+    25% {
+        transform: translateX(1000px) rotate(90deg);
+        background-color: lightgreen;
+    }
+    50% {
+        transform: translateX(1000px) rotate(180deg);
+        background-color: pink;
+    }
+    75% {
+        transform: translateX(100px) rotate(270deg);
+        background-color: lightyellow;
+    }
+    100% {
+        transform: translateX(0) rotate(360deg);
+        background-color: lightblue;
+    }
+}
+
+
+
+.card_body{
+    width: 200px;
+    height: 250px;
+    background-color: rgb(43, 42, 42);
+    color: aliceblue;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 17px;
+    line-height: 25px;
+}
+.card_body button{
+
+
+
+    width: 100px;
+height: 36px;
+background-color: aliceblue;
+color: black;
+border-radius: 10px;
+position: relative;
+top: 50px;
+left: -27px;
+}
+
+.card_head{
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    color: red;
+    font-style: italic;
+}
+
+.container{
+    display: flex;
+    gap: 100px;
+}
